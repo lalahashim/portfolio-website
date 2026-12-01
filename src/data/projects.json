@@ -8,22 +8,6 @@
         "dateCreated": "30 Jul 2025"
     },
     {
-        "photo": "/projects/learn-italian.png",
-        "name": "Learn Italian",
-        "description": "A website to learn Italian online — explore words and grammar.",
-        "tools": ["React", "Vite", "TailwindCSS", "JavaScript"],
-        "link": "https://learn-italian-henna.vercel.app/",
-        "dateCreated": "19 jul 2025"
-    },
-    {
-        "photo": "/projects/finance-tracker.png",
-        "name": "Finance Tracker",
-        "description": "Finance buddy: log expenses and income to see your balance in real time.",
-        "tools": ["React", "Vite", "TailwindCSS", "JavaScript"],
-        "link": "https://finance-tracker-theta-jet.vercel.app/",
-        "dateCreated": "10 Jul 2025"
-    },
-    {
         "photo": "/projects/uni-project.png",
         "name": "The Baku Experience",
         "description": "A concept tourism website built for a university assignment to simulate a real travel service.",
